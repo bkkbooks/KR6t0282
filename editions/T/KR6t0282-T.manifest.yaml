@@ -1,0 +1,118 @@
+canonical_identifier: bkk:krp/KR6t0282/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0282/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0282_001-T.yaml, hash: 'sha256:efaf56a488883fe755eb7b6b1183cb60c94cb177c41936aa4057c1d5046fd5e9'}
+  - {seq: 2, filename: KR6t0282_002-T.yaml, hash: 'sha256:8f2b3a11bccd162b0e71f3428cd41a4ef650a2ade2422321fcdeaa75dade2ecb'}
+  - {seq: 3, filename: KR6t0282_003-T.yaml, hash: 'sha256:d027c0659d802ec3a595cb2462b3c96c66b50abfbd6dd1f0984bc318a0c81154'}
+  - {seq: 4, filename: KR6t0282_004-T.yaml, hash: 'sha256:f9ab5d31cc291dcbe9ca6ae49d8c4a7d1cc30222dfb50a86077f8037cde21f59'}
+  - {seq: 5, filename: KR6t0282_005-T.yaml, hash: 'sha256:ba07d725bd66055f99390cbc213669ccd7226f2dcf2ae0a3d273ae0dbce6c108'}
+  - {seq: 6, filename: KR6t0282_006-T.yaml, hash: 'sha256:ca4ac8755ea097f7fb6b137f93e4da388931bdcdede821d02c3fb2fceee32606'}
+  - {seq: 7, filename: KR6t0282_007-T.yaml, hash: 'sha256:9c4169c6cc397775baff4dd87669a41b95198bb12d47c122f09a3c04dc1cb9f8'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0282_001-T.markers.yaml, hash: 'sha256:1aca6f7c32f6951a3cf2413485d683d65a851f1a1f1ac6248873e8509970a32b'}
+  - {seq: 2, role: markers, filename: assets/KR6t0282_002-T.markers.yaml, hash: 'sha256:38e51e8436ebca5115bf3b6abbe4b30d6495a42c004b5aa65543f56b7c98fd89'}
+  - {seq: 3, role: markers, filename: assets/KR6t0282_003-T.markers.yaml, hash: 'sha256:231ea73f182b35150dc27ddc89e0c999918e1a096c88efe7765b8e52bf1f28bc'}
+  - {seq: 4, role: markers, filename: assets/KR6t0282_004-T.markers.yaml, hash: 'sha256:fe9d18ec3a73bae8bc0d4eafba4e42851c44610b90b9090de2cf0e1d9acd9018'}
+  - {seq: 5, role: markers, filename: assets/KR6t0282_005-T.markers.yaml, hash: 'sha256:7d7fbaeb001e9be808af89624b022e0d486283e2ce7a7baf999267865dcb4dfe'}
+  - {seq: 6, role: markers, filename: assets/KR6t0282_006-T.markers.yaml, hash: 'sha256:89a69eae0b15218d4b1e86edbd5b8fa716565120835d139c86fb59a44decb20c'}
+  - {seq: 7, role: markers, filename: assets/KR6t0282_007-T.markers.yaml, hash: 'sha256:841f11f41bc6fb7aab41f47264b800918766d90034f34a513456dc8976c511ab'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1179
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2385
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2476
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2902
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1521
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1355
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 3334
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6t0282_T_007-0615a18.h.7
+    span:
+    - body
+    - 0
+    - 3334
+  label: 附録二門
+  type: section
+  level: 2
+metadata:
+  title: 五家參祥要路門
+  identifiers:
+    krp: KR6t0282
+    canon: T
+    vol: '81'
+    'no': '2576'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0282.xml
+  edition:
+    short: T
+hash: sha256:c10f151c7cb7f0f84294b7bbf26f20acdaeb79dcdf71632760f1308386522f09
